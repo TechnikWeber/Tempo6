@@ -8,7 +8,13 @@
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
 </p>
 
-**▶ Play in your browser: [technikweber.github.io/Tempo6](https://technikweber.github.io/Tempo6/)** · on a computer or a phone held sideways, nothing to install, no sign-up.
+<p>
+  <a href="https://technikweber.github.io/Tempo6/"><b>Play in your browser</b></a> &nbsp;·&nbsp;
+  <a href="#vehicles"><b>Vehicles</b></a> &nbsp;·&nbsp;
+  <a href="https://technikweber.github.io/2026/tempo6-rennspiel-mit-rollstuehlen/"><b>Blog post (German)</b></a>
+</p>
+
+Runs on a computer or a phone held sideways, nothing to install, no sign-up.
 
 A racing game with power wheelchairs and mobility scooters. Every vehicle starts at 12 km/h (on paper: the legal 6) in the Reha-Parcours, a training course with a seesaw, a rocking bridge and a balance beam. Get through once and the throttle comes off; then earn Schrauben (screws) with laps, races and stunts and spend them on increasingly questionable tuning until 75 km/h. The game is in English and switches to German with one button on the start screen.
 
